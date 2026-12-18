@@ -1,6 +1,6 @@
 # Cycle-1-2-Implementation-of-distance-vector-routing-protocol-RIP-Cisco-packet-tracer
 # 🧪 EXPT.NO: 2  
-📅 DATE: *(Insert Date)*
+📅 DATE: 10.10.2026
 
 ## 📌 TITLE  
 **Implementation of Distance Vector Routing Protocol (RIP)**
@@ -43,10 +43,8 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 ---
 
 ## 🗺️ NETWORK DIAGRAM  
-*(Insert diagram or screenshot from Packet Tracer)*
-
 ---
-<img width="1082" height="423" alt="image" src="https://github.com/user-attachments/assets/c87b4e16-a5ab-4f20-acba-4140468d3b4d" />
+<img width="1920" height="1080" alt="Screenshot (505)" src="https://github.com/user-attachments/assets/5a8020f6-213b-4e9a-98aa-117e6da5a15a" />
 
 ## 🧭 PROCEDURE
 
@@ -122,7 +120,7 @@ R 192.168.3.0 [120/1] via 192.168.2.2, FastEthernet0/1
 R 192.168.4.0 [120/1] via 192.168.2.2, FastEthernet0/1
 ```
 ---
-<img width="882" height="687" alt="image" src="https://github.com/user-attachments/assets/cdc69c5a-fd55-4456-8f96-b4d7cbbb0f11" />
+<img width="705" height="796" alt="Screenshot 2026-12-05 141907" src="https://github.com/user-attachments/assets/897cd457-12c3-4764-af94-6c108994f605" />
 
 ### Expected output on Router1:
 ```
@@ -130,7 +128,7 @@ R 192.168.1.0 [120/1] via 192.168.2.1, FastEthernet0/0
 R 192.168.2.0 [120/1] via 192.168.2.1, FastEthernet0/0
 ```
 ---
-<img width="864" height="839" alt="image" src="https://github.com/user-attachments/assets/d9170e29-0377-4661-83a4-7c3df139bfb4" />
+<img width="697" height="795" alt="Screenshot 2026-12-05 142333" src="https://github.com/user-attachments/assets/47b799a8-1bcf-4542-8e93-fb1ce2e806bf" />
 
 ## 📶 Ping Test Between PCs
 Example: Ping from PC0 to PC3
@@ -141,7 +139,7 @@ C:\> ping 192.168.3.2
 
 ## 📤 OUTPUT
 ---
-<img width="972" height="487" alt="image" src="https://github.com/user-attachments/assets/dbb66617-e002-49e9-aba7-4051c2831995" />
+<img width="703" height="797" alt="Screenshot 2026-12-05 142450" src="https://github.com/user-attachments/assets/c5d020aa-ee4a-472f-b7d0-6e1e386c4c03" />
 
 ## 📝 RESULT
 Thus, the computers in multiple networks using Distance Vector Routing Protocol are successfully connected and the connectivity between them is verified.
